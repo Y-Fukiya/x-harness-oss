@@ -8,10 +8,12 @@ allowBuilds:
   workerd: set this to true or false
 
 overrides:
-  "@hono/node-server": "2.0.11"
+  "@hono/node-server": "2.1.11"
   esbuild: "0.28.1"
-  postcss: "8.5.22"
-  sharp: "0.35.3"
+  postcss: "8.5.34"
+  sharp: "0.35.6"
+  "miniflare@4>undici": "7.30.5"
+  "miniflare@4>ws": "8.23.1"
 
 onlyBuiltDependencies:
   - esbuild
